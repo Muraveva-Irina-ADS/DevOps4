@@ -1,0 +1,6 @@
+[application_servers]
+remote_node ansible_host=92.255.79.244 ansible_user=root ansible_password=tNvU8Vywu3sC@, ansible_become_password=tNvU8Vywu3sC@,
+
+[application_servers:vars]
+ansible_python_interpreter=/usr/bin/python3
+
